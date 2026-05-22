@@ -19,7 +19,7 @@ function SingleRoute() {
     const user = student.find(s=> s.id === parseInt(params.id))
 
     if(!user){
-        return <h1>loding......</h1>
+        return <h1>loding....</h1>
     }
 
 
